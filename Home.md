@@ -18,6 +18,13 @@ https://codeanywhere.com/
 共用アカウントを作成しました。
 `mit.seminars.ac@gmail.com`
 パスワードは個別に。
+
+### 構築方法
+上記サイトで個人アカウントを作成すれば、自分個人の環境が利用できます。
+以下に作成した手順を記載しておきます。
+
+まずはインスタンスの作成です。
+CentOSを選択してください。
 ![instance](https://user-images.githubusercontent.com/9310683/43682541-bdac83dc-98b2-11e8-876f-04b61710511d.png)
 
 #### 日本語環境整備
