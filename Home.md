@@ -91,7 +91,7 @@ Host heroku.com
 
 ```
 git clone https://github.com/practiceSDT/JavaSeminar.git
-git clone git@github.com:practiceSDT/JavaTestTool.git
+git clone git@github.com:practiceSDT/JavaSeminar.git
 cd JavaTestTool/
 cd mit-javaseminar-oo-lesson1
 vim pom.xml
