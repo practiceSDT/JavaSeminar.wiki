@@ -65,7 +65,7 @@ source "$HOME/.sdkman/bin/sdkman-init.sh"
 sdk install springboot
 spring --version
 ```
-鍵とディレクトリの作成です。多少お好みで。
+
 ```
 cd
 mkdir git
@@ -73,7 +73,19 @@ mkdir git
 公開鍵の確認とsshの設定
 ```
 cd .ssh
+```
+
+わかる方のみの手順です。
+作成したインスタンスには、公開鍵が作成されています。
+内容を送ってもらえれば、githubのセミナサイトに登録します。
+登録するとgitプロトコルで通信できるようになり、ユーザ名とパスワードを入力せずpushできます。
+わかる人は、どうぞ連絡してください。
+まずは参照のみで、後ほど。
+```
 cat id_rsa.pub
+```
+gitプロトコルは`git clone git@github.com:practiceSDT/JavaSeminar.git`な感じ。
+```
 vim config
 ```
 編集内容
@@ -89,32 +101,33 @@ Host heroku.com
  StrictHostKeyChecking no
 ```
 
+セミナのgithubからクローンしましょう。
 ```
+cd ../git/
 git clone https://github.com/practiceSDT/JavaSeminar.git
-git clone git@github.com:practiceSDT/JavaSeminar.git
-cd JavaTestTool/
-cd mit-javaseminar-oo-lesson1
-vim pom.xml
-git commit -a -m "Add exec:java to pom."
-git push
 ```
 
-親POMはローカルリポジトリにインストール
+親pomをインストールし、必要なレッスンを試してみます。
+```
+cd JavaSeminar/
+cd mit-javaseminar-oo-parent/
+mvn install
+cd ..
+cd mit-javaseminar-oo-lesson1/
+mvn clean compile exec:java
+```
+一旦この辺りで。
 
+springbootの一次貼り付け
 ```
-mvn clean install
-mvn clean install exec:java
-```
-
-```
+cd
 curl -O https://repo.spring.io/release/org/springframework/boot/spring-boot-cli/2.0.3.RELEASE/spring-boot-cli-2.0.3.RELEASE-bin.zip
 unzip spring-boot-cli-2.0.3.RELEASE-bin.zip
 cd /home/cabox/spring-2.0.3.RELEASE
 sudo ln -s ./shell-completion/bash/spring /etc/bash_completion.d/spring
-```
-```
 sdk ls springboot
 ```
+
 ```
 javac -encoding UTF-8 -d mit/javaseminar/oo/lesson1/. mit/javaseminar/oo/lesson1/SimpleJanken.java
 java -classpath mit/javaseminar/oo/lesson1/. mit.javaseminar.oo.lesson1.SimpleJanken
