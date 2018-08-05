@@ -24,6 +24,9 @@ https://codeanywhere.com/
 以下に作成した手順を記載しておきます。
 
 まずはインスタンスの作成です。
+なんとかこんな感じの画面にたどり着いて下さい。最初の最初は画面とっていませんでした。
+![codeanywhere](https://user-images.githubusercontent.com/9310683/43684250-ab1d771a-98d7-11e8-9eb2-41d725b6233b.png)
+
 CentOSを選択してください。
 ![instance](https://user-images.githubusercontent.com/9310683/43682541-bdac83dc-98b2-11e8-876f-04b61710511d.png)
 
