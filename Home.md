@@ -26,7 +26,7 @@ sudo vi /etc/sysconfig/i18n
 編集内容
 ```
 LANG="ja_JP.utf8"
-SYSFONT="latarcyrheb-sun16"`
+SYSFONT="latarcyrheb-sun16"
 ```
 
 ロケールの確認
