@@ -15,7 +15,7 @@
 `mit.seminars.ac@gmail.com`
 パスワードは個別に。
 
-### 日本語環境整備
+#### 日本語環境整備
 
 日本語パッケージの適用と文字コード設定
 ```
@@ -40,6 +40,7 @@ locale -a
 ```
 sudo reboot
 ```
+#### 必要ソフトのインストール
 JDKのインストールで最新を指定する。1.8以上が必要です。
 ```
 yum search jdk
@@ -66,16 +67,20 @@ sdk install springboot
 spring --version
 ```
 
+### セミナコンテンツの作成
+フォルダを作成します。
 ```
 cd
 mkdir git
 ```
+
+***
+#### わかる方のみの手順です。
+
 公開鍵の確認とsshの設定
 ```
 cd .ssh
 ```
-
-わかる方のみの手順です。
 作成したインスタンスには、公開鍵が作成されています。
 内容を送ってもらえれば、githubのセミナサイトに登録します。
 登録するとgitプロトコルで通信できるようになり、ユーザ名とパスワードを入力せずpushできます。
@@ -101,9 +106,10 @@ Host heroku.com
  StrictHostKeyChecking no
 ```
 
-セミナのgithubからクローンしましょう。
+### セミナのgithubからクローンしましょう。
 ```
-cd ../git/
+cd
+cd git/
 git clone https://github.com/practiceSDT/JavaSeminar.git
 ```
 
