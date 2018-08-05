@@ -11,7 +11,11 @@
 
 ## codeanywhere Web環境作成
 
-共用アカウント
+freeのインスタンスが作成できます。
+個人PCにLinuxインストールする必要ありません。
+https://codeanywhere.com/
+
+共用アカウントを作成しました。
 `mit.seminars.ac@gmail.com`
 パスワードは個別に。
 ![instance](https://user-images.githubusercontent.com/9310683/43682541-bdac83dc-98b2-11e8-876f-04b61710511d.png)
