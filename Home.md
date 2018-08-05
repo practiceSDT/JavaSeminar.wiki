@@ -14,6 +14,7 @@
 共用アカウント
 `mit.seminars.ac@gmail.com`
 パスワードは個別に。
+![instance](https://user-images.githubusercontent.com/9310683/43682541-bdac83dc-98b2-11e8-876f-04b61710511d.png)
 
 #### 日本語環境整備
 
@@ -89,6 +90,7 @@ cd .ssh
 ```
 cat id_rsa.pub
 ```
+![catpub](https://user-images.githubusercontent.com/9310683/43682544-d5fe96b4-98b2-11e8-8929-d5983c6584fa.png)
 gitプロトコルは`git clone git@github.com:practiceSDT/JavaSeminar.git`な感じ。
 ```
 vim config
