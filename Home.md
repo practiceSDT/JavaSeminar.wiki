@@ -75,7 +75,7 @@ mkdir git
 ```
 
 ***
-#### わかる方のみの手順です。
+### コンテンツにpushする時が来たら。。。の手順です。
 
 公開鍵の確認とsshの設定
 ```
@@ -105,6 +105,7 @@ Host github.com
 Host heroku.com
  StrictHostKeyChecking no
 ```
+***
 
 ### セミナのgithubからクローンしましょう。
 ```
